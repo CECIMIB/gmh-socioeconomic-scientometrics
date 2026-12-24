@@ -1,0 +1,52 @@
+{
+  "title": "Socioeconomic development and knowledge generation in global mental health: R analytical and visualization pipeline",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "description": "<p>R source code for data harmonisation, three-stage longitudinal ecological modelling (stratified linear regressions, restricted maximum likelihood random-effects meta-analysis, and exploratory meta-regressions), temporal trend sensitivity analyses, population-adjusted rate analyses, and publication-grade visualization for the study <em>Socioeconomic development and knowledge generation in global mental health</em>.</p>",
+  "creators": [
+    {
+      "name": "Visconti-Lopez, Fabriccio J.",
+      "affiliation": "Universidad Científica del Sur, Lima, Peru",
+      "orcid": "0000-0002-8056-2112"
+    },
+    {
+      "name": "Bendezu-Quispe, Guido",
+      "affiliation": "Unidad de Investigación para la Generación y Síntesis de Evidencias en Salud, Vicerrectorado de Investigación, Universidad San Ignacio de Loyola, Lima, Peru",
+      "orcid": "0000-0002-5140-0843"
+    },
+    {
+      "name": "Hernández-Páez, David A.",
+      "affiliation": "Center for Meta-Research and Scientometrics in Biomedical Sciences, Barranquilla, Colombia",
+      "orcid": "0000-0002-6742-3185"
+    },
+    {
+      "name": "Obando-Eljadue, Daniel",
+      "affiliation": "Grupo Prometheus y Biomedicina Aplicada a las Ciencias Clínicas, Facultad de Medicina, Universidad de Cartagena, Cartagena, Colombia",
+      "orcid": "0009-0004-5413-8432"
+    },
+    {
+      "name": "Barceló-Martinez, Ernesto",
+      "affiliation": "Clínica Colsanitas S.A., Clínica Iberoamérica, Barranquilla, Colombia",
+      "orcid": "0009-0001-1666-080X"
+    },
+    {
+      "name": "Picón-Jaimes, Yelson Alejandro",
+      "affiliation": "Centre d'Atenció Primària La Pau, Gerència Territorial de Barcelona, Institut Català de la Salut, Barcelona, Spain",
+      "orcid": "0000-0002-7498-5346"
+    },
+    {
+      "name": "Lozada-Martinez, Ivan David",
+      "affiliation": "Biomedical Scientometrics and Evidence-Based Research Unit, Department of Health Sciences, Universidad de la Costa, Barranquilla, Colombia",
+      "orcid": "0000-0002-1960-7334"
+    }
+  ],
+  "keywords": [
+    "Mental Health",
+    "Socioeconomic Factors",
+    "Global Health",
+    "Scientometrics",
+    "Meta-Research",
+    "R"
+  ]
+}
