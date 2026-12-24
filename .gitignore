@@ -1,0 +1,13 @@
+# R session and temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# macOS system files
+.DS_Store
+
+# Exclude raw proprietary bibliographic exports
+data/*.xlsx
+data/*.csv
+output/data_clean.csv
